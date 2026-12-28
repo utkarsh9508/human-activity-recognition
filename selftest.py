@@ -6,7 +6,7 @@ It creates a small SYNTHETIC dataset in data/selftest/ (it never touches your re
 recordings), then runs every part of the project: training (ST-GCN, bone stream, AGCN,
 CNN-LSTM), random and cross-subject splits, evaluation and two-stream fusion,
 ONNX + INT8 export, graph visualisation, and the squat / jumping-jack counters.
-Finishes with "ALL CHECKS PASSED", or tells you which step failed - send that to us.
+Finishes with "ALL CHECKS PASSED", or tells you which step failed.
 Add --keep to keep the self-test files afterwards.
 """
 import argparse
